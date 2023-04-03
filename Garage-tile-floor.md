@@ -1,0 +1,4 @@
+Our garage tile floors are created in the USA, and we are delighted to provide them. They were built to bear huge loads, including rolling lifts, large pickup trucks, hefty tool chests, and SUVs, and were intended for use in your home garage. In addition to our textured surface, the Coin Top surface pattern is intended to give an extra layer of protection when walking on them. The high-impact polymer material used to make the tiles is lightweight and robust enough to handle large rollover loads. The high-impact polymer is also incredibly stain-resistant. Because materials do not adhere to them well, the tiles are quite stain-resistant. Our rigid high-impact polymer was precisely designed (hard). The consequence of interlocking floor tiles to create a floor is a sturdy, solid surface on which you may drive your automobiles.
+
+https://modutile.com/product/coin-top-garage-floor-tiles-pp/
+
